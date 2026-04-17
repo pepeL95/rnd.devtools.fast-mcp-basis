@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fast-mcp-basis"
+version = "0.1.0"
+description = "Minimal FastMCP server scaffold with a health tool."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "fastmcp==3.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+fast-mcp-basis = "server.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
