@@ -1,6 +1,13 @@
+from pathlib import Path
+import sys
+
 from fastmcp import FastMCP
 
-from .tools import register_tools
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from server.tools import register_tools
+else:
+    from .tools import register_tools
 
 
 def create_mcp() -> FastMCP:
@@ -14,6 +21,8 @@ def create_mcp() -> FastMCP:
 
 
 mcp = create_mcp()
+server = mcp
+app = mcp
 
 
 def main() -> None:

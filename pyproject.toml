@@ -7,7 +7,7 @@ name = "fast-mcp-basis"
 version = "0.1.0"
 description = "Minimal FastMCP server scaffold with a health tool."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 dependencies = [
   "fastmcp==3.1.0",
 ]

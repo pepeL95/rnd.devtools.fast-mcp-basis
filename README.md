@@ -25,9 +25,12 @@ python -m server
 In another shell, you can inspect or call the server with the FastMCP CLI:
 
 ```bash
-fastmcp list src/server/app.py:mcp
-fastmcp call src/server/app.py:mcp health --json
+fastmcp list src/server/app.py
+fastmcp call src/server/app.py health --json
 ```
+
+`fastmcp run` supports `file.py:object` syntax, but `fastmcp list` and `fastmcp call`
+expect the Python file path directly and discover `mcp`, `server`, or `app` from that file.
 
 ## Test
 
